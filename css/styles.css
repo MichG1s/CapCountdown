@@ -1,0 +1,84 @@
+@charset "utf-8";
+
+.mountains-of-christmas-regular {
+  font-family: "Mountains of Christmas", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.mountains-of-christmas-bold {
+  font-family: "Mountains of Christmas", serif;
+  font-weight: 700;
+  font-style: normal;
+  text-align: center;
+}
+
+
+.h1-center {
+    text-align: center;
+}
+
+.image-text {
+
+  font-size: 5rem;
+  font-weight: 900;
+  background-image: url('../png/tree.png');
+  background-size: cover;
+  background-position: center;
+
+}
+
+html {
+   background: linear-gradient(to bottom, rgb(#9d2a2a), rgb(#FFFFFF));
+   font-family: Verdana, Geneva, sans-serif;
+   min-height: 100%;
+}
+
+
+.grid-container {
+  display: grid;
+}
+
+
+.conv1 {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  background-color: lightblue;
+  padding: 10px;
+  gap: 20px;
+ 
+}
+
+.conv1 div {
+  background-color: lightblue;
+  border: 1px solid black;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+  background-color: #7d2121;
+ 
+} 
+
+header {
+    background-color: #7d2121;
+    outline: black;
+    stroke-width: 0%;
+}
+
+body {
+  background-color: lightblue;
+  width: 1100px;
+  margin: 0 auto;
+}
+
+/* p {
+  background: rgb(255 84 104 / 30%);
+  border: 2px solid rgb(255 84 104);
+  padding: 10px;
+  margin: 10px;
+}
+
+span {
+  background: white;
+  border: 1px solid black;
+} */
