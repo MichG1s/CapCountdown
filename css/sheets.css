@@ -1,4 +1,45 @@
 .img1 {
-  display: block;
-  margin-inline: auto;
+  display: grid;
+  max-width: 150%;
+  margin-right: 200px;
+  width: 410px;
+  height: auto;
+  border-radius: 20px;
+  
+}
+
+.img2 {
+    display: grid;
+  max-width: 150%;
+  margin-right: 200px;
+  width: 410px;
+  height: auto;
+  border-radius: 20px;
+}
+
+#demo {
+  width: 350px;
+}
+
+.item2 {
+  width: 350px;
+
+}
+
+.item3 {
+  width: 350px;
+}
+
+.item4 {
+  width: 350px;
+}
+div {
+ height: 200px;
+  width: 50%;
+}
+
+.boxheader {
+  text-align: center;
+  position: sticky;
+  margin-top: -5px;
 }
