@@ -16,22 +16,40 @@
   height: auto;
   border-radius: 20px;
 }
+.img3 {
+    display: grid;
+  max-width: 50%;
+  margin-right: 200px;
+  width: 410px;
+  height: auto;
+  border-radius: 20px;
+}
 
 #demo {
   width: 350px;
-  text-align: center;
+  display: block;
+  align-content: center;
+  color: lightblue;
 }
 
 .item2 {
   width: 350px;
+  color: lightblue;
 }
 
 .item3 {
   width: 350px;
+  color: lightblue;
 }
 
 .item4 {
   width: 350px;
+  color: lightblue;
+
+}
+.item5 {
+  width: 350px;
+  color: lightblue;
 }
 div {
  height: 200px;
@@ -41,5 +59,6 @@ div {
 .boxheader {
   text-align: center;
   position: sticky;
-  margin-top: -5px;
+  margin-top: -3px;
+  color: lightblue;
 }
